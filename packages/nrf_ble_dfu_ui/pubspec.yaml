@@ -13,7 +13,7 @@ dependencies:
   nrf_ble_dfu:
     path: ../../
   # BLE through one Rust core (replaces flutter_blue_plus and its license).
-  flutter_blue_rs: ^0.1.0
+  flutter_blue_rs: ^0.2.0
   # SmpManager, the Zephyr transport (kept apart so apps need not take sqflite).
   nrf_ble_dfu_smp:
     path: ../nrf_ble_dfu_smp
